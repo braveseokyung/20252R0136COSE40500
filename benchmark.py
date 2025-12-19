@@ -1,6 +1,6 @@
-from sync import run_sync
+from sync_runner import run_sync
 import asyncio
-from async import run_async
+from async_runner import run_async
 
 N_TASKS = 5
 
